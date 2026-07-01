@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0634/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 消除一切閃電障難隨求如意陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1402.xml
+    old_id: T21n1402
+hash: sha256:7d4edd5fa8fd837bf7d1f67902c03d5e9d0bca979c483c6e3c3453ecc7b3a73a

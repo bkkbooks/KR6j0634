@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0634/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0634/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 消除一切閃電障難隨求如意陀羅尼經
+  identifiers:
+    krp: KR6j0634
+    cbeta: T21n1402
+    cbeta_old_id: T21n1402
+    authorityid: CA0003572
+    json_key: T1402
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1402.xml
+    old_id: T21n1402
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0634_000-T.yaml, hash: 'sha256:7d4edd5fa8fd837bf7d1f67902c03d5e9d0bca979c483c6e3c3453ecc7b3a73a'}
+  - {seq: 1, filename: KR6j0634_001-T.yaml, hash: 'sha256:afe8a7b5016f1f06c3a7be7946b99c6bfa89832d12ccc6ddb01a92df677afcd8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0634_000-T.markers.yaml, hash: 'sha256:7ec74c87a4679704edad6a010f9354b2d380a1b634cc198b5d47e534b5780e93'}
+  - {seq: 1, role: markers, filename: assets/KR6j0634_001-T.markers.yaml, hash: 'sha256:7c3ec1d4b5deff405f67e6ee2feb729ccc2ca8850b8ff1cf4f18c80924a2e989'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0634_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1687
+  label: '消除一切閃電障難隨求如意陀
+
+    羅尼經'
+  type: juan
+  level: 1
+hash: sha256:b9954d47ae4004fde806e23fe0cdcbd8dd86bd6f0213b552b9d51648f0385618
